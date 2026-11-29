@@ -1,4 +1,4 @@
-# Episode 11 — The Boneyard and the Swarm
+# Episode 3 — The Boneyard and the Swarm
 
 *…and whether the machine is the madness or the way out.*
 
