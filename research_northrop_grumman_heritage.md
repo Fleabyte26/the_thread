@@ -1,0 +1,35 @@
+# The Thread: Northrop Grumman heritage research notes
+
+Dec 13, 2026. Status marks: **Fact (sourced)**, **Recall** (from general knowledge, needs a citation before scripting), **Open** (not established).
+
+## The lineage behind the B-21 builder
+
+- **Recall.** Northrop Grumman is largely the sum of its acquisitions: Grumman (1994), Westinghouse defense electronics (1996), Litton and Newport News Shipbuilding (2001), TRW (2002), Orbital ATK (2018). Newport News was later spun off into Huntington Ingalls.
+- **Recall.** Northrop acquired TRW in 2002 for about $7.8 billion after an initially hostile bid. TRW Automotive was sold to Blackstone in 2003 and bought by ZF Friedrichshafen in 2015.
+
+## TRW
+
+- **Recall.** Began as a Cleveland maker of engine valves (Thompson Products); merged with Ramo-Wooldridge, founded by Simon Ramo and Dean Wooldridge after they left Hughes. Did the systems engineering for the US ICBM program.
+- **Recall.** Built Pioneer 10, the Apollo lunar module descent engine (the engine that brought Apollo 13 home), the Compton Gamma Ray Observatory and the Chandra X-ray Observatory. The James Webb Space Telescope prime contract was won by the TRW team at Space Park, Redondo Beach, as Northrop was taking over.
+- **Recall.** Its credit-reporting arm was spun off and became Experian.
+- **Fact.** Space Park in Redondo Beach opened November 1, 1961 and is now owned and operated by Northrop Grumman. Source: https://en.wikipedia.com/wiki/Space_Park
+
+## Grumman, the "Iron Works"
+
+- **Recall.** Bethpage and Calverton, Long Island, New York: Wildcat, Hellcat, A-6 Intruder, F-14 Tomcat, E-2 Hawkeye, Apollo lunar module. Nickname came from the ruggedness of its Navy aircraft.
+- **Recall.** Not to be confused with Long Beach, California, which was Douglas / McDonnell Douglas (DC-8, DC-9, MD-80, C-17) and never part of Northrop.
+
+## Jack Northrop (candidate for a "Ones Who Got Nothing" style passage)
+
+- **Recall.** His flying wing bombers were cancelled and scrapped in 1949. In 1980, frail and unable to speak, he was shown a model of the then-secret B-2 and reportedly wrote that he now knew why God had kept him alive for 25 years. He died about ten months later. Verify the quote and its source.
+
+## The Alpha laser and the Capistrano Test Site
+
+- **Fact.** The Capistrano Test Site was a 2,700-acre R&D complex in the hills at the edge of Camp Pendleton, established in 1963 by TRW. Northrop Grumman operated it after 2002 until its closure in 2011. Source: https://clui.org/ludb/site/capistrano-test-site
+- **Fact.** The land was leased long-term from the owners of the Mission Viejo Ranch. Source: https://www.globalsecurity.org/space/library/report/enviro/ctsebses.pdf
+- **Fact.** The site also hosted the Navy/ARPA NACL laser in the 1970s and MIRACL, a 2.2 megawatt deuterium fluoride laser. Alpha was completed in 1986 and testing began in 1987. Source: https://stock.periscopefilm.com/74572-thrust-for-tomorrow-trw-san-juan-capistrano-rocket-engine-testing/
+- **Fact.** Alpha was a megawatt-class, cylindrical hydrogen fluoride chemical laser designed in the mid-1980s for the space-based laser program; a 1999 press account put its cost at $200 million. Sources: https://www.globalsecurity.org/space/library/news/1999/991001-news-madden.htm and https://www.photonics.com/Articles/TRW-Conducts-Record-Setting-Test-of-Alpha-Laser/a6080
+- **Fact.** In 1997 Alpha was first fired through the 4-meter LAMP telescope and Lockheed Martin beam control system (Alpha LAMP Integration). Source: https://www.globalsecurity.org/space/library/news/1997/bmd970331c.htm
+- **Fact.** Its 22nd firing, on March 28, 2000, raised output power by 25 percent. Integrated tests continued in December 2000 for the Space-Based Laser Integrated Flight Experiment (TRW, Lockheed Martin, Boeing). Sources: photonics.com link above and https://spacenews.com/?p=30590
+- **Recall.** The Space-Based Laser flight experiment was cancelled in the early 2000s, ending Alpha's purpose.
+- **Open.** What happened to the Alpha hardware itself after the program ended and the site closed in 2011. Not established in this pass.
