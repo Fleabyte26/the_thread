@@ -45,3 +45,18 @@ All lines in this section are **Recall** (general physics and program knowledge)
 - Consequences of the design: no power plant needed (plausible for a satellite); firings lasted seconds, limited by the fuel carried; it needed very low pressure, so it suited space and had to be ground-tested in a vacuum chamber; the exhaust was hot hydrogen fluoride, toxic and corrosive.
 - MIRACL, at the same site, used deuterium instead of hydrogen, shifting the wavelength to about 3.8 microns, which passes through the atmosphere far better.
 - Thread question: chemical lasers reached megawatt power in the 1980s and 1990s, a level electric lasers are only now approaching. They were set aside because of fuel logistics and toxic exhaust, in favor of solid-state and fiber lasers that run on electricity. A technology that worked and was abandoned.
+
+## Airborne lasers: material for "The Wasted Years" theme
+
+All lines in this section are **Recall**; verify dates and details before scripting.
+
+- **YAL-1A Airborne Laser.** A modified 747-400 freighter and the only one built; a second aircraft was planned and never funded. There was no YAL-2.
+- It carried a megawatt-class chemical oxygen iodine laser (COIL): chlorine reacted with a hydrogen peroxide mixture to produce energised oxygen, which passed its energy to iodine, which emitted the beam at about 1.3 microns. Six modules sat in the rear fuselage; the beam travelled forward to a rotating ball turret in the nose.
+- Laser exhaust was vented overboard through openings in the belly of the aft fuselage.
+- The laser was built by TRW, later Northrop Grumman, with development work at the Capistrano Test Site: a direct descendant of Alpha and MIRACL. Boeing was prime contractor; Lockheed Martin supplied beam control.
+- It shot down a boosting ballistic missile in a February 2010 test. The program was then cancelled.
+- The aircraft was flown to the boneyard at Davis-Monthan in February 2012, stripped of usable parts and scrapped in September 2014. No airframe survives.
+- Reasons given for cancellation: limited shots per load of chemicals, hazardous fuel handling on the ground, and a useful range that would have required orbiting close to hostile territory.
+- **Airborne Laser Laboratory.** A modified NKC-135 of the 1970s and early 1980s with a gas dynamic carbon dioxide laser firing from a turret on top of the fuselage. Shot down Sidewinder missiles and a drone in 1983. Preserved at the National Museum of the US Air Force.
+- **Advanced Tactical Laser.** A C-130 fitted in the 2000s with a smaller COIL firing from a belly turret at ground targets.
+- Thread line: a 747 that shot down a ballistic missile with a beam of light, reduced to scrap four years later. Ties to the boneyard in "The Boneyard and the Swarm".
