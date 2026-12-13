@@ -33,3 +33,15 @@ Dec 13, 2026. Status marks: **Fact (sourced)**, **Recall** (from general knowled
 - **Fact.** Its 22nd firing, on March 28, 2000, raised output power by 25 percent. Integrated tests continued in December 2000 for the Space-Based Laser Integrated Flight Experiment (TRW, Lockheed Martin, Boeing). Sources: photonics.com link above and https://spacenews.com/?p=30590
 - **Recall.** The Space-Based Laser flight experiment was cancelled in the early 2000s, ending Alpha's purpose.
 - **Open.** What happened to the Alpha hardware itself after the program ended and the site closed in 2011. Not established in this pass.
+
+## How Alpha worked: a chemical laser
+
+All lines in this section are **Recall** (general physics and program knowledge); confirm against a technical source before scripting.
+
+- The beam's energy came from a chemical reaction, not from electricity. Kris's phrasing: it consolidated chemical energy into its bursts.
+- A combustion chamber produced free fluorine atoms. The hot gas was driven through rings of small supersonic nozzles and hydrogen was injected into the flow.
+- Fluorine and hydrogen react to form hydrogen fluoride, leaving the new molecules in an excited, vibrating state. With mirrors around the gas stream, the molecules release that energy as coherent infrared light at about 2.7 microns.
+- In effect a rocket engine whose exhaust gives up its energy as a beam instead of thrust, which is why a rocket-propulsion company like TRW built it.
+- Consequences of the design: no power plant needed (plausible for a satellite); firings lasted seconds, limited by the fuel carried; it needed very low pressure, so it suited space and had to be ground-tested in a vacuum chamber; the exhaust was hot hydrogen fluoride, toxic and corrosive.
+- MIRACL, at the same site, used deuterium instead of hydrogen, shifting the wavelength to about 3.8 microns, which passes through the atmosphere far better.
+- Thread question: chemical lasers reached megawatt power in the 1980s and 1990s, a level electric lasers are only now approaching. They were set aside because of fuel logistics and toxic exhaust, in favor of solid-state and fiber lasers that run on electricity. A technology that worked and was abandoned.
